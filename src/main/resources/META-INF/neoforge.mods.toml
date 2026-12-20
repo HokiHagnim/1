@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="cdgnuclearbridge"
+version="1.0.0"
+displayName="CDG <-> SQ-Nuclear Fluid Bridge"
+authors="generated with Claude"
+description='''Fluid Bridge block that converts crude oil and diesel between Create Diesel Generators and SQ-Nuclear.'''
+
+[[dependencies.cdgnuclearbridge]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.174,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.cdgnuclearbridge]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.cdgnuclearbridge]]
+    modId="createdieselgenerators"
+    type="required"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.cdgnuclearbridge]]
+    modId="nuclearsq"
+    type="required"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"

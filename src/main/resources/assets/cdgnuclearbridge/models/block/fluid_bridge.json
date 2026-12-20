@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "cdgnuclearbridge:block/fluid_bridge_side",
+    "north": "cdgnuclearbridge:block/fluid_bridge_out",
+    "south": "cdgnuclearbridge:block/fluid_bridge_in",
+    "east":  "cdgnuclearbridge:block/fluid_bridge_side",
+    "west":  "cdgnuclearbridge:block/fluid_bridge_side",
+    "up":    "cdgnuclearbridge:block/fluid_bridge_side",
+    "down":  "cdgnuclearbridge:block/fluid_bridge_side"
+  }
+}

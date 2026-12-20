@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=north": { "model": "cdgnuclearbridge:block/fluid_bridge" },
+    "facing=east":  { "model": "cdgnuclearbridge:block/fluid_bridge", "y": 90 },
+    "facing=south": { "model": "cdgnuclearbridge:block/fluid_bridge", "y": 180 },
+    "facing=west":  { "model": "cdgnuclearbridge:block/fluid_bridge", "y": 270 },
+    "facing=up":    { "model": "cdgnuclearbridge:block/fluid_bridge", "x": 270 },
+    "facing=down":  { "model": "cdgnuclearbridge:block/fluid_bridge", "x": 90 }
+  }
+}
